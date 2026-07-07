@@ -1,0 +1,248 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #d1dbe2;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+       
+        fieldset {
+            border: 2px solid blue;
+            width :500px;
+            min-height: 250;
+        }
+
+      
+        .account-box {
+            background-image: url("image2.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        
+        input[type="text"],
+        input[type="password"],
+        input[type="email"],
+        input[type="url"],
+        select,
+        textarea {
+            background-color: white;
+        }
+
+          
+            input[type="text"]:hover,
+            input[type="password"]:hover,
+            input[type="email"]:hover,
+            input[type="url"]:hover,
+            select:hover,
+            textarea:hover {
+                background-color: lightblue;
+            }
+
+     
+        input[type="submit"] {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 6px 15px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Registration Form</h1>
+
+    <table cellspacing="5">
+
+        <tr>
+
+            <td>
+
+                <fieldset>
+                    <legend>General Information:</legend>
+
+                    <table cellpadding="8">
+
+                        <tr>
+                            <td><b>First Name</b></td>
+                            <td>: <input type="text"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Last Name</b></td>
+                            <td>: <input type="text"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Gender</b></td>
+                            <td>
+                                :
+                                <input type="radio" name="gender"> Male
+                                <input type="radio" name="gender"> Female
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Father's Name</b></td>
+                            <td>
+                                :
+                                <input type="text">
+                                <input type="file">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Mother's Name</b></td>
+                            <td>: <input type="text"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Blood Group</b></td>
+                            <td>
+                                :
+                                <select>
+                                    <option></option>
+                                    <option>A+</option>
+                                    <option>A-</option>
+                                    <option>B+</option>
+                                    <option>B-</option>
+                                    <option>AB+</option>
+                                    <option>AB-</option>
+                                    <option>O+</option>
+                                    <option>O-</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Religion</b></td>
+                            <td>
+                                :
+                                <select>
+                                    <option></option>
+                                    <option>Islam</option>
+                                    <option>Hinduism</option>
+                                    <option>Christianity</option>
+                                    <option>Buddhism</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                    </table>
+
+                </fieldset>
+
+            </td>
+
+            <td>
+
+                <fieldset>
+                    <legend>Contact Information:</legend>
+
+                    <table cellpadding="8">
+
+                        <tr>
+                            <td><b>Email</b></td>
+                            <td>: <input type="email"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Phone/Mobile</b></td>
+                            <td>: <input type="text"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Website</b></td>
+                            <td>: <input type="url"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Address</b></td>
+
+                            <td>
+
+                                <fieldset>
+                                    <legend>Present Address</legend>
+
+                                    <select>
+                                        <option>Bangladesh</option>
+                                        <option>India</option>
+                                        <option>Pakistan</option>
+                                    </select>
+
+                                    <select>
+                                        <option>Dhaka</option>
+                                        <option>Chattogram</option>
+                                        <option>Rajshahi</option>
+                                        <option>Khulna</option>
+                                    </select>
+
+                                    <br><br>
+
+                                    <textarea rows="5" cols="22" placeholder="Road/Street/City"></textarea>
+
+                                    <br><br>
+
+                                    <input type="text" placeholder="Post Code">
+
+                                </fieldset>
+
+                            </td>
+
+                        </tr>
+
+                    </table>
+
+                </fieldset>
+
+            </td>
+
+            <td>
+
+                <fieldset class="account-box">
+                    <legend>Account Information</legend>
+
+                    <table cellpadding="12">
+
+                        <tr>
+                            <td><b>Username</b></td>
+                            <td>: <input type="text"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Password</b></td>
+                            <td>: <input type="password"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Confirm Password</b></td>
+                            <td>: <input type="password"></td>
+                        </tr>
+
+                    </table>
+
+                </fieldset>
+
+                <br>
+
+                <input type="submit" value="Register">
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</body>
+</html>
